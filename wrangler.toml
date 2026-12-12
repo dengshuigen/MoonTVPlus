@@ -4,6 +4,15 @@ compatibility_flags = ["nodejs_compat"]
 main = "./cloudflare-worker.ts"
 minify = true
 
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
+
 # 静态资源配置
 # Cloudflare Workers Assets 用于服务静态文件
 [assets]
